@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "VNU-HUS MAT3508 - Bài tập nhóm"
-last_modified_at: 2026-11-28
+last_modified_at: 2026-12-12
 lang: "vi"
 katex: true
 ---
@@ -127,7 +127,7 @@ Bấm vào số Group để xem đề tài và kho bài làm tương ứng.
 | 16/12/2026 | Thứ Tư | 2 | [Group 7](#topic-e52684eec25c) | 508-T5 | |
 | 16/12/2026 | Thứ Tư | 3 | [Group 12](#topic-115877b203fb) | 508-T5 | |
 | 16/12/2026 | Thứ Tư | 4 | [Group 9](#topic-1e500271315d) | 508-T5 | |
-| 18/12/2026 | Thứ Sáu | 7 | [Group 14](#topic-91fdcc3a5035) | 506-T3 | Lịch cũ 25/11 |
+| 18/12/2026 | Thứ Sáu | 9 | [Group 14](#topic-91fdcc3a5035) | 502-T3 | Lịch cũ 25/11 |
 
 ### Hoán đổi ca thuyết trình
 
